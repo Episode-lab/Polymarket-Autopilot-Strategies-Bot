@@ -48,6 +48,17 @@ The message under the main menu is the protection after a restart: bots are stop
 - **Watchdog.** A status screen shows the state of every service, the server load and the response time of the Polymarket and exchange interfaces.
 - **Multi-user mode** was tested by the project owner.
 
+## Full package (private repository)
+
+The private repository includes more than this demonstration page shows:
+
+- the engine and the Telegram bot (Go);
+- the dashboard: a price and signal chart, with data collected on the server;
+- the backtester: Python scripts, configs and a Go replay tool;
+- the strategy modules and deploy scripts.
+
+API keys are not included. For access, write to epiai.lab@gmail.com.
+
 ## Technology
 
 | Part | What is used |
