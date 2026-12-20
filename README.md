@@ -37,6 +37,8 @@ The message under the main menu is the protection after a restart: bots are stop
 | Keys | Each user loads their own Polymarket keys. Positions and settings are stored per user. |
 | Strategies | A user can run several strategies at the same time. The number of slots depends on the role. |
 | Risk | Position size, stop loss, take profit, drawdown stop, trading schedule, alerts. |
+| Orders | The bot opens positions with **limit orders** and with **market orders**. |
+| Testing | A user can test a strategy and the bot in Telegram, in Paper mode, before live trading. To start a test, the project owner starts the engine. |
 | Modes | **Paper**: virtual trades on real-time prices, the default. **Live**: the user's real account. |
 | Languages | Russian and English. The interface and the system alerts follow the language the user picks. |
 | Data | The bot stores the Telegram numeric ID, role, access period, language and settings. Names and phone numbers are not collected. |
