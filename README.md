@@ -8,7 +8,7 @@
 
 [Русская версия](README.ru.md)
 
-> **The closed part is open by invitation only.** The engine and the strategy code are in a private repository. We are ready to collaborate: write to [epiai.lab@gmail.com](mailto:epiai.lab@gmail.com).
+> **This is a demonstration page.** The engine, the strategy code and the full description are in a private repository. **For access to the originals, write to [epiai.lab@gmail.com](mailto:epiai.lab@gmail.com).** We are ready to collaborate.
 
 **Polymarket Autopilot Strategies Bot** is a Telegram bot with a trading engine for Polymarket Bitcoin "Up or Down" rounds (5 minutes and 15 minutes). One server serves many users. The administrator decides who gets access and for how long. Each user loads their own keys, picks ready-made strategies and sets their own risk rules.
 
