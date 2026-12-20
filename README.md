@@ -48,6 +48,17 @@ The message under the main menu is the protection after a restart: bots are stop
 - **Watchdog.** A status screen shows the state of every service, the server load and the response time of the Polymarket and exchange interfaces.
 - **Multi-user mode** was tested by the project owner.
 
+## Technology
+
+| Part | What is used |
+|---|---|
+| Engine and Telegram bot | Go |
+| Control interface | Telegram bot (the administrator and the users manage everything from Telegram) |
+| Users, settings and trades | SQLite database |
+| Messages between the engine and the bot | Redis |
+| Backtests and research tools | Python (private) |
+| Deploy scripts | Shell |
+
 ## Server
 
 | | |
