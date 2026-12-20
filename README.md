@@ -14,6 +14,20 @@
 
 > **Disclaimer.** This project is in development and is not financial advice. Nothing is sold at this stage. Results of past tests do not promise future results. Trading on prediction markets and crypto is risky and is restricted in some countries: check your local law and the Polymarket terms yourself. **Paper mode is the default. Live mode is the user's own choice and risk.** Some strategies are not validated and run in paper mode only. This project is not affiliated with Polymarket.
 
+## Interface
+
+Screenshots are interface examples taken on a new account with no trades yet. Numbers are zero by design.
+
+| Main menu | Bot settings | User profile | Wallet statistics |
+|---|---|---|---|
+| ![Main menu](assets/bot-main-menu.png) | ![Bot settings](assets/bot-settings.png) | ![User profile](assets/bot-profile.png) | ![Wallet statistics](assets/bot-wallet-stats.png) |
+
+The message under the main menu is the protection after a restart: bots are stopped and trading resumes only when the user presses Start in Bot Settings.
+
+**Watchdog.** The state of every engine module, all healthy at the time of the screenshot.
+
+![Watchdog modules](assets/bot-watchdog.png)
+
 ## How it works
 
 | Part | What it does |
@@ -43,6 +57,10 @@
 | Placement | Servers in the EU1 and EU2 regions are recommended: they are expected to have the lowest delay to the Polymarket CLOB, Gamma and Data interfaces. |
 
 ## Strategy results (backtests)
+
+**Real account.** Screenshot of the real Polymarket account where different strategies were tested live with real money. The all-time profit/loss chart shows growth. Amounts are hidden. Below: results of separate backtests on historical data.
+
+![Real Polymarket account: profit and loss chart, amounts hidden](assets/real-account.png)
 
 These strategies were checked on historical data. Strategy code is not published and names are short codes.
 **Win rate is the share of correct signals. It is not profit.** Past results do not guarantee future results.
