@@ -6,7 +6,7 @@
 ![Default mode](https://img.shields.io/badge/default%20mode-paper-success)
 ![For sale](https://img.shields.io/badge/for%20sale-not%20yet-lightgrey)
 
-[Русская версия](README.ru.md)
+**English** · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Türkçe](README.tr.md) · [Español](README.es.md)
 
 > **This is a demonstration page.** The engine, the strategy code and the full description are in a private repository. **For access to the originals, write to [epiai.lab@gmail.com](mailto:epiai.lab@gmail.com).** We are ready to collaborate.
 

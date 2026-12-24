@@ -6,7 +6,7 @@
 ![Режим по умолчанию](https://img.shields.io/badge/режим%20по%20умолчанию-paper-success)
 ![Продажа](https://img.shields.io/badge/продажа-пока%20нет-lightgrey)
 
-[English version](README.md)
+[English](README.md) · **Русский** · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Türkçe](README.tr.md) · [Español](README.es.md)
 
 > **Это демонстрационная страница.** Движок, код стратегий и полное описание лежат в закрытом репозитории. **Для доступа к оригиналам пишите на [epiai.lab@gmail.com](mailto:epiai.lab@gmail.com).** Мы готовы к сотрудничеству.
 
