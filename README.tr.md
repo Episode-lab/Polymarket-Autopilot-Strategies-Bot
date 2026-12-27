@@ -8,7 +8,7 @@
 
 [English](README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · **Türkçe** · [Español](README.es.md)
 
-> **Bu bir tanıtım sayfasıdır.** Motor, strateji kodu ve tam açıklama özel bir depodadır. **Orijinallere erişim için [epiai.lab@gmail.com](mailto:epiai.lab@gmail.com) adresine yazın.** İş birliğine hazırız.
+> **Bu bir tanıtım sayfasıdır.** Motor, strateji kodu ve tam açıklama özel bir depodadır. **Orijinallere erişim için epiai.lab [at] gmail.com adresine yazın.** İş birliğine hazırız.
 
 **Polymarket Autopilot Strategies Bot**, Polymarket Bitcoin “Up or Down” turları (5 dakika ve 15 dakika) için işlem motoru olan bir Telegram botudur. Tek bir sunucu birçok kullanıcıya hizmet verir. Yönetici, kimin erişim alacağına ve ne kadar süre alacağına karar verir. Her kullanıcı kendi anahtarlarını yükler, hazır stratejiler seçer ve kendi risk kurallarını belirler.
 
@@ -59,7 +59,7 @@ Ana menünün altındaki mesaj, yeniden başlatma sonrası korumadır: botlar du
 - geriye dönük test aracı: Python betikleri, yapılandırmalar ve Go ile yazılmış bir yeniden oynatma aracı;
 - strateji modülleri ve dağıtım betikleri.
 
-API anahtarları dahil değildir. Erişim için epiai.lab@gmail.com adresine yazın.
+API anahtarları dahil değildir. Erişim için epiai.lab [at] gmail.com adresine yazın.
 
 ## Teknoloji
 
@@ -123,4 +123,4 @@ Testlerin bir kısmı, üçüncü taraf bir depodan alınan herkese açık 7 gü
 
 Güvenlik ve sınırlamalarla ilgili ayrıntılar, davetiyeyle erişilebilen özel açıklamadadır.
 
-> **Çeviri hakkında.** Bu sayfa bir yapay zekâ modeli tarafından çevrilmiştir ve hata içerebilir. Bir hata fark ederseniz epiai.lab@gmail.com adresine yazın veya [GitHub'da bir kayıt açın](https://github.com/Episode-lab/Polymarket-Autopilot-Strategies-Bot/issues) ve hatanın yerini belirtin.
+> **Çeviri hakkında.** Bu sayfa bir yapay zekâ modeli tarafından çevrilmiştir ve hata içerebilir. Bir hata fark ederseniz epiai.lab [at] gmail.com adresine yazın veya [GitHub'da bir kayıt açın](https://github.com/Episode-lab/Polymarket-Autopilot-Strategies-Bot/issues) ve hatanın yerini belirtin.

@@ -8,7 +8,7 @@
 
 [English](README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Türkçe](README.tr.md) · **Español**
 
-> **Esta es una página de demostración.** El motor, el código de las estrategias y la descripción completa están en un repositorio privado. **Para acceder a los originales, escriba a [epiai.lab@gmail.com](mailto:epiai.lab@gmail.com).** Estamos dispuestos a colaborar.
+> **Esta es una página de demostración.** El motor, el código de las estrategias y la descripción completa están en un repositorio privado. **Para acceder a los originales, escriba a epiai.lab [at] gmail.com.** Estamos dispuestos a colaborar.
 
 **Polymarket Autopilot Strategies Bot** es un bot de Telegram con un motor de trading para las rondas de Bitcoin «Up or Down» de Polymarket (5 minutos y 15 minutos). Un servidor atiende a muchos usuarios. El administrador decide quién obtiene acceso y por cuánto tiempo. Cada usuario carga sus propias claves, elige estrategias listas y define sus propias reglas de riesgo.
 
@@ -59,7 +59,7 @@ El repositorio privado incluye más de lo que muestra esta página de demostraci
 - el backtester: scripts de Python, configuraciones y una herramienta de reproducción en Go;
 - los módulos de estrategias y los scripts de despliegue.
 
-Las claves de API no están incluidas. Para acceder, escriba a epiai.lab@gmail.com.
+Las claves de API no están incluidas. Para acceder, escriba a epiai.lab [at] gmail.com.
 
 ## Tecnología
 
@@ -123,4 +123,4 @@ Una parte de las pruebas usó un conjunto público de datos de cotizaciones de 7
 
 Los detalles sobre seguridad y limitaciones están en la descripción privada, disponible por invitación.
 
-> **Sobre la traducción.** Esta página fue traducida por un modelo de IA y puede contener errores. Si encuentra un error, escriba a epiai.lab@gmail.com o [abra una incidencia en GitHub](https://github.com/Episode-lab/Polymarket-Autopilot-Strategies-Bot/issues) e indique dónde está.
+> **Sobre la traducción.** Esta página fue traducida por un modelo de IA y puede contener errores. Si encuentra un error, escriba a epiai.lab [at] gmail.com o [abra una incidencia en GitHub](https://github.com/Episode-lab/Polymarket-Autopilot-Strategies-Bot/issues) e indique dónde está.
